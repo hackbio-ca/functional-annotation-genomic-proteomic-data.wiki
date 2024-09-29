@@ -32,15 +32,12 @@ categorize UniProt ID
 # Project Layout
 ```mermaid
 graph TD;
-    Input_protein_seqs-->tumours;
-    tumours-->APIs;
+    Input_protein_seqs-->APIs;
     APIs-->InterPro;
     APIs-->UniProt;
     APIs-->Ensemble;
-    APIs-->GO;
     InterPro-->query_result;
     Ensemble-->query_result;
-    GO-->query_result;
     UniProt-->query_result;
     query_result-->GO_terms;
 ```
