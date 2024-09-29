@@ -85,3 +85,24 @@ evolutionary divergence
 Sickle Cell Anemia: hemoglobin
 
 Tumour: p53
+
+
+1. **Protein Name -> GO (Gene Ontology) -> Diseases Pathways**:
+   - **Step**: Start with the protein name and search for its Gene Ontology (GO) annotations.
+   - **Tools**: Use resources like the [[Gene Ontology Consortium](https://www.geneontology.org/)](https://www.geneontology.org/) or [[UniProt](https://www.uniprot.org/help/gene_ontology)](https://www.uniprot.org/help/gene_ontology) to find GO terms related to the protein.
+   - **Outcome**: Identify the biological processes, molecular functions, and cellular components associated with the protein. [This can help link the protein to specific disease pathways](https://www.geneontology.org/)⁹.
+
+2. **Protein Name -> UniProt -> Sequence**:
+   - **Step**: Use the protein name to find its sequence in the UniProt database.
+   - **Tools**: Search [UniProt](https://www.uniprot.org/) using the protein name.
+   - **Outcome**: Obtain the protein sequence and other relevant information such as functional annotations and known interactions¹⁷.
+
+3. **Sequence -> InterPro -> ID, Family & Domains**:
+   - **Step**: Input the protein sequence into InterPro to identify protein families, domains, and important sites.
+   - **Tools**: Use [InterPro](https://www.ebi.ac.uk/interpro/) for functional analysis and classification of proteins.
+   - **Outcome**: Get detailed information about the protein's family, domains, and functional sites⁴⁵.
+
+4. **BLAST -> Sequence Similarity**:
+   - **Step**: Perform a BLAST search to find sequences similar to your protein.
+   - **Tools**: Use the [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/) tool.
+   - **Outcome**: Identify homologous sequences and infer functional and evolutionary relationships¹³¹⁴.
