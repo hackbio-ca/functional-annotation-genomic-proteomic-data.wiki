@@ -23,3 +23,19 @@ Tumor: p53
 # Methodology
 
 orphaned proteins
+
+# Project Layout
+```mermaid
+graph TD;
+    Input_protein_seqs-->tumors;
+    tumors-->APIs;
+    APIs-->Interpro;
+    APIs-->Ensemble;
+    APIs-->GO;
+    APIs-->KEGG;
+    Interpro-->query_result;
+    Ensemble-->query_result;
+    GO-->query_result;
+    KEGG-->query_result;
+    query_result-->GO_terms;
+```
