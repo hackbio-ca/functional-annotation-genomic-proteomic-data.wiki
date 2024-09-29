@@ -52,7 +52,7 @@ graph TD;
 Improve model
 
 Current: Sequence
-Current: Mutation cause & 3D structure
+Future: Mutation cause & 3D structure
 
 # Rebuttal
 Accuracy: check against existing data for partially characterized proteins
