@@ -25,9 +25,7 @@ Protein Name -> Uniprot -> Sequence
 
 Sequence -> InterPro -> ID, family & domains
 
-BLAST p -> sequence similarity
-
-categorize UniProt ID
+BLAST -> sequence similarity
 
 # Project Layout
 ```mermaid
@@ -64,7 +62,10 @@ Example:
 
 Improve model
 
+Reproducible: dependencies & containerization
+
 Current: Sequence
+
 Future: Mutation cause & 3D structure
 
 # Rebuttal
@@ -80,7 +81,6 @@ Some proteins are not annotated nor characterized:
 modify/translate other proteins
 
 evolutionary divergence
-
 
 Sickle Cell Anemia: hemoglobin
 
