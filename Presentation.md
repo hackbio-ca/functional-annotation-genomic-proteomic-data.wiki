@@ -17,7 +17,7 @@ John McLeod: diabetes -> insulin
 
 # Methodology
 
-Reseach on orpthaned/unannotated proteins
+Reseach on orphaned/unannotated proteins
 
 Protein Name -> GO -> diseases pathways
 
@@ -45,7 +45,23 @@ graph TD;
     query_result-->GO_terms;
 ```
 
+# Model
+Dataset: Human proteome ~20k of reviewed proteins (UniProt)
+
+Model: multiple Logistic Regressions (PyTorch)
+
+Input: 15k of InterPro domains (0/1 vector)
+
+Output: 20k of GO terms
+
 # Results
+
+Training the model
+![training_process](https://github.com/user-attachments/assets/c2cf2380-4c1f-4086-a048-aa27d63e102c)
+
+Example:
+
+![Screenshot from 2024-09-29 13-52-09](https://github.com/user-attachments/assets/c4862359-4239-4b73-953d-08beb7789a42)
 
 # Future work
 
