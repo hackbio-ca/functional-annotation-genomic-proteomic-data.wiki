@@ -41,7 +41,7 @@ graph TD;
     InterPro-->query_result;
     Ensemble-->query_result;
     GO-->query_result;
-    UnirPot-->query_result;
+    UniProt-->query_result;
     query_result-->GO_terms;
 ```
 
